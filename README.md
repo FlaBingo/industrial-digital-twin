@@ -62,8 +62,8 @@ The analytical pipeline anchor relies on the physical attributes derived from an
 └── requirements.txt              # Environment dependencies
 ```
 
-🚀 Quick Start & Installation
-Prerequisites
+## 🚀 Quick Start & Installation
+### Prerequisites
 Ensure you have Python 3.10+ installed on your workspace environment.
 
 1. Clone the Workspace
